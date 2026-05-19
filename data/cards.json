@@ -1,0 +1,74 @@
+[
+  {
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d001",
+    "name": "Raj Pervi",
+    "designation": "Technical Architect",
+    "bio": "Building scalable systems that power the future of enterprise technology.",
+    "company": "Systel India",
+    "email": "rpervi@inevia.co",
+    "phone": "+91 97680 24911",
+    "linkedin": "https://linkedin.com/in/raj-pervi-a06256227",
+    "profileColor": "#4F46E5",
+    "createdAt": "2026-05-19T08:00:00.000Z"
+  },
+  {
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d002",
+    "name": "Priya Sharma",
+    "designation": "Product Manager",
+    "bio": "Turning complex problems into products people love to use every day.",
+    "company": "InnovateTech",
+    "email": "priya.sharma@innovatetech.io",
+    "phone": "+91 98765 43210",
+    "linkedin": "https://linkedin.com/in/priyasharma",
+    "profileColor": "#E11D48",
+    "createdAt": "2026-05-19T08:01:00.000Z"
+  },
+  {
+    "id": "f47ac10b-58cc-4372-a567-0e02b2c3d003",
+    "name": "Alex Chen",
+    "designation": "UX Designer",
+    "bio": "Crafting interfaces that are as intuitive as they are beautiful.",
+    "company": "DesignForge",
+    "email": "alex.chen@designforge.co",
+    "phone": "+1 415 555 0192",
+    "linkedin": "https://linkedin.com/in/alexchen-ux",
+    "profileColor": "#059669",
+    "createdAt": "2026-05-19T08:02:00.000Z"
+  },
+  {
+    "id": "2e302510-1010-4b93-8abd-13d39edcafdd",
+    "name": "RAJ RAMDAS PERVI",
+    "designation": "Technical Architect",
+    "bio": "Technical Architect",
+    "company": "Systel india pvt ltd",
+    "email": "rpervi@inevia.co",
+    "phone": "9876543123",
+    "linkedin": "",
+    "profileColor": "#D97706",
+    "createdAt": "2026-05-19T06:55:00.495Z"
+  },
+  {
+    "id": "b05fd6fb-6e9f-4de8-8af8-46762915097b",
+    "name": "RAJ PERVI",
+    "designation": "technical architect ",
+    "bio": "technical architect ",
+    "company": "systel india",
+    "email": "rpervi@inevia.co",
+    "phone": "987654312",
+    "linkedin": "https://www.linkedin.com/in/raj-pervi-a06256227/",
+    "profileColor": "#D97706",
+    "createdAt": "2026-05-19T07:00:00.494Z"
+  },
+  {
+    "id": "9ed317ae-566a-4fac-9d48-a5e2892ea7ea",
+    "name": "sdsd",
+    "designation": "sdsds",
+    "bio": "sdsds",
+    "company": "sddfd",
+    "email": "dfd@dfdf.co",
+    "phone": "3432434",
+    "linkedin": "",
+    "profileColor": "#2563EB",
+    "createdAt": "2026-05-19T08:15:52.869Z"
+  }
+]
